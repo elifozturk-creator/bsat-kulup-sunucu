@@ -1,0 +1,4 @@
+total 4.0K
+-rw-r--r-- 1 elifnurrr elifnurrr 454 Dec 14 21:07 kulup-2026-12-14.tar.gz
+srv/kulup/
+srv/kulup/index.html
